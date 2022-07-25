@@ -1,1 +1,0 @@
-python backtesting package - bt
