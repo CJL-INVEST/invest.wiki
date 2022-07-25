@@ -1,3 +1,7 @@
+# 개요
+
+본 문서는 bt_run으로 수행된 결과에서 사용할 수 있는 함수를 정리한다.
+
 # display()
 Displays an overview containing descriptive stats for the Series provided.
 
